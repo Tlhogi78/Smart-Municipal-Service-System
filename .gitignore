@@ -1,0 +1,17 @@
+# Maven build files
+target/
+
+# NetBeans private settings
+nbproject/private/
+
+# IDE files
+.idea/
+*.iml
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Municipal Service Request</title>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+
+        <h1>Smart Municipal Service Management System</h1>
+        <h2>Submit a Service Request</h2>
+
+        <form action="submitRequest" method="POST">
+
+            <label for="citizenName">Citizen Name:</label><br>
+            <input type="text" id="citizenName"
+                   name="citizenName" required><br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email"
+                   name="email" required><br><br>
+
+            <label for="serviceType">Request Type:</label><br>
+            <select id="serviceType" name="serviceType" required>
+                <option value="">Select a service</option>
+                <option value="Water">Water</option>
+                <option value="Electricity">Electricity</option>
+                <option value="Roads">Roads</option>
+                <option value="Waste">Waste Management</option>
+                <option value="Other">Other</option>
+            </select><br><br>
+
+            <label for="description">Description:</label><br>
+            <textarea id="description" name="description"
+                      rows="5" required></textarea><br><br>
+
+            <label for="address">Property Address:</label><br>
+            <input type="text" id="address"
+                   name="address" required><br><br>
+
+            <button type="submit">Submit Request</button>
+
+        </form>
+
+    </body>
+</html>
